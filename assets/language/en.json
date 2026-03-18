@@ -1,7 +1,7 @@
 {
   "location": "Enable Location",
   "location2": "Turn on your location to get accurate delivery, faster service, and a better experience tailored to your area",
-  "welcome": "Welcome to BDM!",
+  "welcome": "Welcome to MSI!",
   "welcome2": "Manage Your Orders. Smarter & Faster.",
   "Log In": "Log In",
   "Sign Up": "Sign Up",
@@ -109,8 +109,8 @@
   "Profile": "Profile",
   "out_of_stock": "Out of stock",
   "go_to_cart": "Go to cart",
-  "cart_notice_1": "BDM is committed to delivering products to you on time, so please release the delivery brother as soon as possible.",
+  "cart_notice_1": "MSI is committed to delivering products to you on time, so please release the delivery brother as soon as possible.",
   "cart_notice_2": "Discount is not applicable if ordered products are returned. Maximum 25% product return is applicable.",
-  "cart_notice_3": "There is no system of selling products on credit in BDM. Therefore, we specially request not to make such an embarrassing proposal.",
+  "cart_notice_3": "There is no system of selling products on credit in MSI. Therefore, we specially request not to make such an embarrassing proposal.",
   "cart_notice_4": "Please send orders before 10 AM. Delivery operations will remain closed on Fridays."
 }

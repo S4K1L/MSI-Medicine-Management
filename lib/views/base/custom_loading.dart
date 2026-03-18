@@ -1,3 +1,4 @@
+import 'package:bdm/main.dart';
 import 'package:flutter/material.dart';
 
 class CustomLoading extends StatelessWidget {
@@ -7,7 +8,14 @@ class CustomLoading extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Center(
-      child: CircularProgressIndicator(color: color ?? Colors.blue[50]),
+      child: SizedBox(
+        width: 36,
+        height: 36,
+        child: CircularProgressIndicator(
+          color: color ?? AppColors.primary,
+          strokeWidth: 3,
+        ),
+      ),
     );
   }
 }
