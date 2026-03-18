@@ -28,7 +28,7 @@ The system aims to simplify medication tracking for individuals, caregivers, and
 
 |              Login Screen              |              Dashboard Screen             |              Medicine List Screen             |
 | :------------------------------------: | :---------------------------------------: | :-------------------------------------------: |
-| ![Login](assets/screenshots/login.png) | ![Dashboard](assets/screenshots/home.png) | ![Medicines](assets/screenshots/medicine.png) |
+| ![Login](assets/ss/login.png) | ![Dashboard](assets/ss/home.png) | ![Medicines](assets/ss/medicine.png) |
 
 ---
 
